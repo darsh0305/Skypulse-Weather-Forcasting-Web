@@ -1,6 +1,3 @@
-# Skypulse-Weather-Forcasting-Web
-SkyPulse 🌤️ — A premium, visually stunning weather application built with vanilla HTML, CSS, and JavaScript. Features real-time data, a 5-day forecast, and a modern glassmorphism UI.
-
 <div align="center">
   <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="SkyPulse Logo" width="150"/>
   <h1>🌤️ SkyPulse Weather App</h1>
@@ -88,3 +85,10 @@ Want to dive deeper into how SkyPulse was built? Check out the project documenta
 - 📋 [Software Requirements (SRS.md)](./SRS.md)
 - 🚀 [Deployment Guide (DEPLOYMENT.md)](./DEPLOYMENT.md)
 
+## 📄 License
+
+This project is open-source and available for educational and personal use. Feel free to fork, modify, and improve it!
+
+<div align="center">
+  Made with ❤️ by the SkyPulse Team
+</div>
